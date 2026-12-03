@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T05:57:43",
+  "updated_at": "2026-12-03T10:26:08",
   "run_summary": {
     "scanned_total": 80,
-    "passed_filter": 17,
+    "passed_filter": 19,
     "alert_count": 1,
-    "elapsed_seconds": 185.7
+    "elapsed_seconds": 217.2
   },
   "market_weather": null,
   "portfolio": [
@@ -14,14 +14,14 @@
       "is_etf": true,
       "cost_price": 150.0,
       "shares": 2000,
-      "price": 97.3,
-      "ma60": 104.86,
-      "ma20": 95.28,
+      "price": 99.2,
+      "ma60": 104.59,
+      "ma20": 95.25,
       "suggested_stop_loss": 135.0,
-      "pnl_percent": -35.13,
-      "pnl_value": -105400,
-      "news_heat_today": 9,
-      "news_heat_yesterday": 7,
+      "pnl_percent": -33.87,
+      "pnl_value": -101600,
+      "news_heat_today": 15,
+      "news_heat_yesterday": 14,
       "ptt_push": 0,
       "ptt_boo": 0,
       "keywords_hit": [
@@ -31,10 +31,6 @@
         },
         {
           "tag": "矽光子",
-          "weight": 5
-        },
-        {
-          "tag": "GB200",
           "weight": 5
         },
         {
@@ -60,10 +56,6 @@
         {
           "tag": "液冷",
           "weight": 3
-        },
-        {
-          "tag": "先進封裝",
-          "weight": 3
         }
       ],
       "inst_net_buy_3d": null,
@@ -72,7 +64,7 @@
       "alert": null,
       "score": 0,
       "light": "🔴 破線警報",
-      "advice": "【🚨 強制停損】股價已跌破你的成本價 10% (150.0 -> 97.3)，觸發強制停損底線！ 資金控管是活下去的唯一原則，請立刻評估出場以保護本金！"
+      "advice": "【🚨 強制停損】股價已跌破你的成本價 10% (150.0 -> 99.2)，觸發強制停損底線！ 資金控管是活下去的唯一原則，請立刻評估出場以保護本金！"
     },
     {
       "code": "2330",
@@ -80,14 +72,14 @@
       "is_etf": false,
       "cost_price": 850.0,
       "shares": 500,
-      "price": 2310.0,
-      "ma60": 2368.08,
-      "ma20": 2209.75,
-      "suggested_stop_loss": 2297.04,
-      "pnl_percent": 171.76,
-      "pnl_value": 730000,
-      "news_heat_today": 13,
-      "news_heat_yesterday": 39,
+      "price": 2315.0,
+      "ma60": 2365.58,
+      "ma20": 2216.0,
+      "suggested_stop_loss": 2294.61,
+      "pnl_percent": 172.35,
+      "pnl_value": 732500,
+      "news_heat_today": 19,
+      "news_heat_yesterday": 37,
       "ptt_push": 0,
       "ptt_boo": 0,
       "keywords_hit": [
@@ -100,10 +92,6 @@
           "weight": 4
         },
         {
-          "tag": "全液冷",
-          "weight": 4
-        },
-        {
           "tag": "AI伺服器",
           "weight": 4
         },
@@ -112,7 +100,7 @@
           "weight": 3
         }
       ],
-      "inst_net_buy_3d": 3647,
+      "inst_net_buy_3d": 2852,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
       "alert": null,
@@ -126,14 +114,183 @@
       "is_etf": true,
       "cost_price": 20.0,
       "shares": 1000,
-      "price": 29.54,
-      "ma60": 33.57,
-      "ma20": 31.11,
-      "suggested_stop_loss": 32.56,
-      "pnl_percent": 47.7,
-      "pnl_value": 9540,
-      "news_heat_today": 19,
-      "news_heat_yesterday": 1,
+      "price": 29.77,
+      "ma60": 33.44,
+      "ma20": 30.75,
+      "suggested_stop_loss": 32.44,
+      "pnl_percent": 48.85,
+      "pnl_value": 9770,
+      "news_heat_today": 6,
+      "news_heat_yesterday": 21,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "矽光子",
+          "weight": 5
+        },
+        {
+          "tag": "CoWoS",
+          "weight": 4
+        },
+        {
+          "tag": "HBM",
+          "weight": 3
+        },
+        {
+          "tag": "液冷",
+          "weight": 3
+        }
+      ],
+      "inst_net_buy_3d": null,
+      "it_continuous_buy": false,
+      "revenue_double_growth": false,
+      "alert": null,
+      "score": 30,
+      "light": "🔴 破線警報",
+      "advice": "【危險警告】股價明顯跌破季線，長線趨勢轉弱。 請嚴格執行停損，切勿隨意凹單或攤平。"
+    }
+  ],
+  "market_scanned": [
+    {
+      "code": "2313",
+      "name": "華通",
+      "is_etf": false,
+      "price": 235.5,
+      "ma60": 213.01,
+      "suggested_stop_loss": 206.62,
+      "inst_net_buy_3d": 33404,
+      "it_continuous_buy": true,
+      "revenue_double_growth": false,
+      "news_heat_today": 4,
+      "news_heat_yesterday": 9,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "Vera Rubin",
+          "weight": 5
+        },
+        {
+          "tag": "矽光子",
+          "weight": 5
+        },
+        {
+          "tag": "全液冷",
+          "weight": 4
+        },
+        {
+          "tag": "快接頭",
+          "weight": 4
+        },
+        {
+          "tag": "AI伺服器",
+          "weight": 4
+        },
+        {
+          "tag": "HBM",
+          "weight": 3
+        },
+        {
+          "tag": "液冷",
+          "weight": 3
+        }
+      ],
+      "alert": null,
+      "score": 85,
+      "light": "🟢 偏多觀察",
+      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。有投信大哥在默默連買吃貨，背後有靠山。 整體看來是好學生，可加入自選股觀察找買點。"
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "is_etf": false,
+      "price": 68.7,
+      "ma60": 63.16,
+      "suggested_stop_loss": 61.27,
+      "inst_net_buy_3d": 31043,
+      "it_continuous_buy": true,
+      "revenue_double_growth": false,
+      "news_heat_today": 10,
+      "news_heat_yesterday": 6,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "Vera Rubin",
+          "weight": 5
+        },
+        {
+          "tag": "矽光子",
+          "weight": 5
+        },
+        {
+          "tag": "快接頭",
+          "weight": 4
+        },
+        {
+          "tag": "AI伺服器",
+          "weight": 4
+        },
+        {
+          "tag": "液冷",
+          "weight": 3
+        },
+        {
+          "tag": "先進封裝",
+          "weight": 3
+        }
+      ],
+      "alert": null,
+      "score": 85,
+      "light": "🟢 偏多觀察",
+      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。有投信大哥在默默連買吃貨，背後有靠山。 整體看來是好學生，可加入自選股觀察找買點。"
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "is_etf": false,
+      "price": 159.5,
+      "ma60": 153.38,
+      "suggested_stop_loss": 148.78,
+      "inst_net_buy_3d": 19220,
+      "it_continuous_buy": true,
+      "revenue_double_growth": false,
+      "news_heat_today": 0,
+      "news_heat_yesterday": 4,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "AI伺服器",
+          "weight": 4
+        },
+        {
+          "tag": "液冷",
+          "weight": 3
+        },
+        {
+          "tag": "先進封裝",
+          "weight": 3
+        }
+      ],
+      "alert": null,
+      "score": 55,
+      "light": "🟡 中立觀望",
+      "advice": "【表現平平】短線跌破月線轉弱，留意是否繼續向下測試季線。有投信大哥在默默連買吃貨，背後有靠山。 目前沒有特別突出的表現，建議多看少做。"
+    },
+    {
+      "code": "2355",
+      "name": "敬鵬",
+      "is_etf": false,
+      "price": 76.7,
+      "ma60": 50.31,
+      "suggested_stop_loss": 48.8,
+      "inst_net_buy_3d": 14083,
+      "it_continuous_buy": false,
+      "revenue_double_growth": false,
+      "news_heat_today": 6,
+      "news_heat_yesterday": 14,
       "ptt_push": 0,
       "ptt_boo": 0,
       "keywords_hit": [
@@ -150,60 +307,6 @@
           "weight": 4
         },
         {
-          "tag": "全液冷",
-          "weight": 4
-        },
-        {
-          "tag": "液冷",
-          "weight": 3
-        },
-        {
-          "tag": "先進封裝",
-          "weight": 3
-        }
-      ],
-      "inst_net_buy_3d": null,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "alert": "news_surge",
-      "score": 30,
-      "light": "🔴 破線警報",
-      "advice": "【危險警告】股價明顯跌破季線，長線趨勢轉弱。 請嚴格執行停損，切勿隨意凹單或攤平。"
-    }
-  ],
-  "market_scanned": [
-    {
-      "code": "1802",
-      "name": "台玻",
-      "is_etf": false,
-      "price": 66.1,
-      "ma60": 62.9,
-      "suggested_stop_loss": 61.01,
-      "inst_net_buy_3d": 54930,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "news_heat_today": 6,
-      "news_heat_yesterday": 18,
-      "ptt_push": 0,
-      "ptt_boo": 0,
-      "keywords_hit": [
-        {
-          "tag": "Vera Rubin",
-          "weight": 5
-        },
-        {
-          "tag": "矽光子",
-          "weight": 5
-        },
-        {
-          "tag": "全液冷",
-          "weight": 4
-        },
-        {
-          "tag": "快接頭",
-          "weight": 4
-        },
-        {
           "tag": "AI伺服器",
           "weight": 4
         },
@@ -226,17 +329,42 @@
       "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
     },
     {
-      "code": "2618",
-      "name": "長榮航",
-      "is_etf": false,
-      "price": 46.85,
-      "ma60": 43.68,
-      "suggested_stop_loss": 42.37,
-      "inst_net_buy_3d": 26966,
+      "code": "009805",
+      "name": "台新美國電力基建",
+      "is_etf": true,
+      "price": 14.83,
+      "ma60": 14.61,
+      "suggested_stop_loss": 14.17,
+      "inst_net_buy_3d": 10982,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
-      "news_heat_today": 2,
-      "news_heat_yesterday": 7,
+      "news_heat_today": 0,
+      "news_heat_yesterday": 1,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "矽光子",
+          "weight": 5
+        }
+      ],
+      "alert": null,
+      "score": 70,
+      "light": "🟡 中立觀望",
+      "advice": "【表現平平】股價維持在季線之上，長線算安全。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "is_etf": false,
+      "price": 269.5,
+      "ma60": 249.4,
+      "suggested_stop_loss": 241.92,
+      "inst_net_buy_3d": 9308,
+      "it_continuous_buy": false,
+      "revenue_double_growth": false,
+      "news_heat_today": 9,
+      "news_heat_yesterday": 15,
       "ptt_push": 0,
       "ptt_boo": 0,
       "keywords_hit": [
@@ -245,24 +373,12 @@
           "weight": 5
         },
         {
-          "tag": "矽光子",
-          "weight": 5
-        },
-        {
           "tag": "全液冷",
-          "weight": 4
-        },
-        {
-          "tag": "快接頭",
           "weight": 4
         },
         {
           "tag": "AI伺服器",
           "weight": 4
-        },
-        {
-          "tag": "HBM",
-          "weight": 3
         },
         {
           "tag": "液冷",
@@ -279,13 +395,50 @@
       "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
     },
     {
-      "code": "2412",
-      "name": "中華電",
+      "code": "6443",
+      "name": "元晶",
       "is_etf": false,
-      "price": 161.0,
-      "ma60": 152.63,
-      "suggested_stop_loss": 148.05,
-      "inst_net_buy_3d": 14137,
+      "price": 29.15,
+      "ma60": 25.72,
+      "suggested_stop_loss": 24.95,
+      "inst_net_buy_3d": 8125,
+      "it_continuous_buy": false,
+      "revenue_double_growth": false,
+      "news_heat_today": 1,
+      "news_heat_yesterday": 6,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "Vera Rubin",
+          "weight": 5
+        },
+        {
+          "tag": "AI伺服器",
+          "weight": 4
+        },
+        {
+          "tag": "液冷",
+          "weight": 3
+        },
+        {
+          "tag": "先進封裝",
+          "weight": 3
+        }
+      ],
+      "alert": null,
+      "score": 80,
+      "light": "🟢 偏多觀察",
+      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
+    },
+    {
+      "code": "1808",
+      "name": "潤隆",
+      "is_etf": false,
+      "price": 46.25,
+      "ma60": 34.66,
+      "suggested_stop_loss": 33.62,
+      "inst_net_buy_3d": 7268,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
       "news_heat_today": 1,
@@ -300,59 +453,6 @@
         {
           "tag": "AI伺服器",
           "weight": 4
-        },
-        {
-          "tag": "先進封裝",
-          "weight": 3
-        }
-      ],
-      "alert": null,
-      "score": 50,
-      "light": "🟡 中立觀望",
-      "advice": "【表現平平】短線跌破月線轉弱，留意是否繼續向下測試季線。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
-    },
-    {
-      "code": "4916",
-      "name": "事欣科",
-      "is_etf": false,
-      "price": 109.0,
-      "ma60": 99.62,
-      "suggested_stop_loss": 96.63,
-      "inst_net_buy_3d": 12313,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "news_heat_today": 3,
-      "news_heat_yesterday": 3,
-      "ptt_push": 0,
-      "ptt_boo": 0,
-      "keywords_hit": [
-        {
-          "tag": "Vera Rubin",
-          "weight": 5
-        },
-        {
-          "tag": "矽光子",
-          "weight": 5
-        },
-        {
-          "tag": "CoWoS",
-          "weight": 4
-        },
-        {
-          "tag": "全液冷",
-          "weight": 4
-        },
-        {
-          "tag": "AI伺服器",
-          "weight": 4
-        },
-        {
-          "tag": "液冷",
-          "weight": 3
-        },
-        {
-          "tag": "先進封裝",
-          "weight": 3
         }
       ],
       "alert": null,
@@ -361,37 +461,37 @@
       "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
     },
     {
-      "code": "00673R",
-      "name": "期元大S&P原油反1",
-      "is_etf": true,
-      "price": 10.77,
-      "ma60": 10.61,
-      "suggested_stop_loss": 10.29,
-      "inst_net_buy_3d": 14814,
-      "it_continuous_buy": false,
+      "code": "9933",
+      "name": "中鼎",
+      "is_etf": false,
+      "price": 61.5,
+      "ma60": 46.55,
+      "suggested_stop_loss": 45.15,
+      "inst_net_buy_3d": 8116,
+      "it_continuous_buy": true,
       "revenue_double_growth": false,
-      "news_heat_today": 0,
-      "news_heat_yesterday": 2,
+      "news_heat_today": 1,
+      "news_heat_yesterday": 0,
       "ptt_push": 0,
       "ptt_boo": 0,
       "keywords_hit": [],
       "alert": null,
-      "score": 50,
-      "light": "🟡 中立觀望",
-      "advice": "【表現平平】短線跌破月線轉弱，留意是否繼續向下測試季線。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
+      "score": 85,
+      "light": "🟢 偏多觀察",
+      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。有投信大哥在默默連買吃貨，背後有靠山。 整體看來是好學生，可加入自選股觀察找買點。"
     },
     {
-      "code": "2313",
-      "name": "華通",
-      "is_etf": false,
-      "price": 226.0,
-      "ma60": 213.4,
-      "suggested_stop_loss": 207.0,
-      "inst_net_buy_3d": 11165,
+      "code": "00413A",
+      "name": "主動玉山關鍵科技",
+      "is_etf": true,
+      "price": 10.31,
+      "ma60": 9.43,
+      "suggested_stop_loss": 9.15,
+      "inst_net_buy_3d": 5505,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
-      "news_heat_today": 6,
-      "news_heat_yesterday": 11,
+      "news_heat_today": 0,
+      "news_heat_yesterday": 1,
       "ptt_push": 0,
       "ptt_boo": 0,
       "keywords_hit": [
@@ -404,15 +504,7 @@
           "weight": 5
         },
         {
-          "tag": "CoWoS",
-          "weight": 4
-        },
-        {
           "tag": "全液冷",
-          "weight": 4
-        },
-        {
-          "tag": "AI伺服器",
           "weight": 4
         },
         {
@@ -426,26 +518,22 @@
       "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
     },
     {
-      "code": "2355",
-      "name": "敬鵬",
+      "code": "2367",
+      "name": "燿華",
       "is_etf": false,
-      "price": 69.8,
-      "ma60": 49.3,
-      "suggested_stop_loss": 47.82,
-      "inst_net_buy_3d": 9346,
+      "price": 46.0,
+      "ma60": 40.9,
+      "suggested_stop_loss": 39.67,
+      "inst_net_buy_3d": 4663,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
-      "news_heat_today": 5,
-      "news_heat_yesterday": 7,
+      "news_heat_today": 3,
+      "news_heat_yesterday": 17,
       "ptt_push": 0,
       "ptt_boo": 0,
       "keywords_hit": [
         {
           "tag": "Vera Rubin",
-          "weight": 5
-        },
-        {
-          "tag": "矽光子",
           "weight": 5
         },
         {
@@ -475,13 +563,50 @@
       "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
     },
     {
-      "code": "2323",
-      "name": "中環",
+      "code": "3715",
+      "name": "定穎投控",
       "is_etf": false,
-      "price": 11.35,
-      "ma60": 10.99,
-      "suggested_stop_loss": 10.66,
-      "inst_net_buy_3d": 11191,
+      "price": 172.0,
+      "ma60": 129.74,
+      "suggested_stop_loss": 125.85,
+      "inst_net_buy_3d": 4977,
+      "it_continuous_buy": false,
+      "revenue_double_growth": false,
+      "news_heat_today": 1,
+      "news_heat_yesterday": 6,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "CoWoS",
+          "weight": 4
+        },
+        {
+          "tag": "AI伺服器",
+          "weight": 4
+        },
+        {
+          "tag": "HBM",
+          "weight": 3
+        },
+        {
+          "tag": "先進封裝",
+          "weight": 3
+        }
+      ],
+      "alert": null,
+      "score": 80,
+      "light": "🟢 偏多觀察",
+      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
+    },
+    {
+      "code": "00882",
+      "name": "中信中國高股息",
+      "is_etf": true,
+      "price": 15.14,
+      "ma60": 15.08,
+      "suggested_stop_loss": 14.63,
+      "inst_net_buy_3d": 5730,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
       "news_heat_today": 0,
@@ -490,43 +615,122 @@
       "ptt_boo": 0,
       "keywords_hit": [],
       "alert": null,
-      "score": 70,
+      "score": 50,
       "light": "🟡 中立觀望",
-      "advice": "【表現平平】股價維持在季線之上，長線算安全。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
+      "advice": "【表現平平】短線跌破月線轉弱，留意是否繼續向下測試季線。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
     },
     {
-      "code": "3715",
-      "name": "定穎投控",
+      "code": "1303",
+      "name": "南亞",
       "is_etf": false,
-      "price": 162.0,
-      "ma60": 128.21,
-      "suggested_stop_loss": 124.36,
-      "inst_net_buy_3d": 6598,
+      "price": 274.5,
+      "ma60": 266.96,
+      "suggested_stop_loss": 258.95,
+      "inst_net_buy_3d": 4040,
+      "it_continuous_buy": true,
+      "revenue_double_growth": false,
+      "news_heat_today": 11,
+      "news_heat_yesterday": 12,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "Vera Rubin",
+          "weight": 5
+        },
+        {
+          "tag": "矽光子",
+          "weight": 5
+        },
+        {
+          "tag": "AI伺服器",
+          "weight": 4
+        }
+      ],
+      "alert": null,
+      "score": 75,
+      "light": "🟢 偏多觀察",
+      "advice": "【體檢優良】股價維持在季線之上，長線算安全。有投信大哥在默默連買吃貨，背後有靠山。 整體看來是好學生，可加入自選股觀察找買點。"
+    },
+    {
+      "code": "00420A",
+      "name": "主動野村亞洲科技",
+      "is_etf": true,
+      "price": 11.3,
+      "ma60": 9.91,
+      "suggested_stop_loss": 9.61,
+      "inst_net_buy_3d": 4974,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
-      "news_heat_today": 5,
-      "news_heat_yesterday": 7,
+      "news_heat_today": 0,
+      "news_heat_yesterday": 0,
       "ptt_push": 0,
       "ptt_boo": 0,
       "keywords_hit": [
         {
           "tag": "CoWoS",
           "weight": 4
+        }
+      ],
+      "alert": null,
+      "score": 80,
+      "light": "🟢 偏多觀察",
+      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "is_etf": false,
+      "price": 265.0,
+      "ma60": 209.3,
+      "suggested_stop_loss": 203.02,
+      "inst_net_buy_3d": 4194,
+      "it_continuous_buy": false,
+      "revenue_double_growth": false,
+      "news_heat_today": 4,
+      "news_heat_yesterday": 2,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "矽光子",
+          "weight": 5
+        },
+        {
+          "tag": "AI伺服器",
+          "weight": 4
+        }
+      ],
+      "alert": "news_surge",
+      "score": 80,
+      "light": "🟢 偏多觀察",
+      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "is_etf": false,
+      "price": 180.0,
+      "ma60": 170.67,
+      "suggested_stop_loss": 165.55,
+      "inst_net_buy_3d": 3765,
+      "it_continuous_buy": false,
+      "revenue_double_growth": false,
+      "news_heat_today": 4,
+      "news_heat_yesterday": 10,
+      "ptt_push": 0,
+      "ptt_boo": 0,
+      "keywords_hit": [
+        {
+          "tag": "GB200",
+          "weight": 5
         },
         {
           "tag": "全液冷",
           "weight": 4
         },
         {
-          "tag": "AI伺服器",
-          "weight": 4
-        },
-        {
-          "tag": "HBM",
-          "weight": 3
-        },
-        {
-          "tag": "液冷",
+          "tag": "先進封裝",
           "weight": 3
         }
       ],
@@ -539,10 +743,10 @@
       "code": "00416A",
       "name": "主動台新臺灣中小",
       "is_etf": true,
-      "price": 8.27,
-      "ma60": 8.22,
-      "suggested_stop_loss": 7.97,
-      "inst_net_buy_3d": 7357,
+      "price": 8.84,
+      "ma60": 8.25,
+      "suggested_stop_loss": 8.0,
+      "inst_net_buy_3d": 3535,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
       "news_heat_today": 0,
@@ -555,30 +759,9 @@
           "weight": 5
         },
         {
-          "tag": "AI伺服器",
+          "tag": "CoWoS",
           "weight": 4
-        }
-      ],
-      "alert": null,
-      "score": 70,
-      "light": "🟡 中立觀望",
-      "advice": "【表現平平】股價維持在季線之上，長線算安全。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
-    },
-    {
-      "code": "9933",
-      "name": "中鼎",
-      "is_etf": false,
-      "price": 58.6,
-      "ma60": 45.91,
-      "suggested_stop_loss": 44.53,
-      "inst_net_buy_3d": 7791,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "news_heat_today": 0,
-      "news_heat_yesterday": 0,
-      "ptt_push": 0,
-      "ptt_boo": 0,
-      "keywords_hit": [
+        },
         {
           "tag": "AI伺服器",
           "weight": 4
@@ -590,42 +773,13 @@
       "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
     },
     {
-      "code": "2610",
-      "name": "華航",
+      "code": "4960",
+      "name": "誠美材",
       "is_etf": false,
-      "price": 21.85,
-      "ma60": 20.98,
-      "suggested_stop_loss": 20.35,
-      "inst_net_buy_3d": 5843,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "news_heat_today": 0,
-      "news_heat_yesterday": 1,
-      "ptt_push": 0,
-      "ptt_boo": 0,
-      "keywords_hit": [
-        {
-          "tag": "矽光子",
-          "weight": 5
-        },
-        {
-          "tag": "先進封裝",
-          "weight": 3
-        }
-      ],
-      "alert": null,
-      "score": 50,
-      "light": "🟡 中立觀望",
-      "advice": "【表現平平】短線跌破月線轉弱，留意是否繼續向下測試季線。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
-    },
-    {
-      "code": "00882",
-      "name": "中信中國高股息",
-      "is_etf": true,
-      "price": 15.26,
-      "ma60": 15.07,
-      "suggested_stop_loss": 14.62,
-      "inst_net_buy_3d": 6087,
+      "price": 26.2,
+      "ma60": 25.66,
+      "suggested_stop_loss": 24.89,
+      "inst_net_buy_3d": 4120,
       "it_continuous_buy": false,
       "revenue_double_growth": false,
       "news_heat_today": 0,
@@ -637,142 +791,6 @@
       "score": 50,
       "light": "🟡 中立觀望",
       "advice": "【表現平平】短線跌破月線轉弱，留意是否繼續向下測試季線。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
-    },
-    {
-      "code": "00413A",
-      "name": "主動玉山關鍵科技",
-      "is_etf": true,
-      "price": 9.77,
-      "ma60": 9.34,
-      "suggested_stop_loss": 9.06,
-      "inst_net_buy_3d": 4176,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "news_heat_today": 0,
-      "news_heat_yesterday": 0,
-      "ptt_push": 0,
-      "ptt_boo": 0,
-      "keywords_hit": [
-        {
-          "tag": "Vera Rubin",
-          "weight": 5
-        },
-        {
-          "tag": "全液冷",
-          "weight": 4
-        },
-        {
-          "tag": "液冷",
-          "weight": 3
-        }
-      ],
-      "alert": null,
-      "score": 70,
-      "light": "🟡 中立觀望",
-      "advice": "【表現平平】股價維持在季線之上，長線算安全。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
-    },
-    {
-      "code": "1808",
-      "name": "潤隆",
-      "is_etf": false,
-      "price": 43.55,
-      "ma60": 34.36,
-      "suggested_stop_loss": 33.33,
-      "inst_net_buy_3d": 3900,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "news_heat_today": 1,
-      "news_heat_yesterday": 0,
-      "ptt_push": 0,
-      "ptt_boo": 0,
-      "keywords_hit": [
-        {
-          "tag": "矽光子",
-          "weight": 5
-        },
-        {
-          "tag": "AI伺服器",
-          "weight": 4
-        },
-        {
-          "tag": "先進封裝",
-          "weight": 3
-        }
-      ],
-      "alert": null,
-      "score": 80,
-      "light": "🟢 偏多觀察",
-      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
-    },
-    {
-      "code": "3029",
-      "name": "零壹",
-      "is_etf": false,
-      "price": 131.0,
-      "ma60": 118.83,
-      "suggested_stop_loss": 115.27,
-      "inst_net_buy_3d": 3256,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "news_heat_today": 2,
-      "news_heat_yesterday": 3,
-      "ptt_push": 0,
-      "ptt_boo": 0,
-      "keywords_hit": [
-        {
-          "tag": "矽光子",
-          "weight": 5
-        },
-        {
-          "tag": "AI伺服器",
-          "weight": 4
-        },
-        {
-          "tag": "液冷",
-          "weight": 3
-        },
-        {
-          "tag": "先進封裝",
-          "weight": 3
-        }
-      ],
-      "alert": null,
-      "score": 80,
-      "light": "🟢 偏多觀察",
-      "advice": "【體檢優良】股價穩站季線之上，趨勢強勢。三大法人近期有明顯的大量買單。 整體看來是好學生，可加入自選股觀察找買點。"
-    },
-    {
-      "code": "6271",
-      "name": "同欣電",
-      "is_etf": false,
-      "price": 218.0,
-      "ma60": 214.84,
-      "suggested_stop_loss": 208.39,
-      "inst_net_buy_3d": 2956,
-      "it_continuous_buy": false,
-      "revenue_double_growth": false,
-      "news_heat_today": 0,
-      "news_heat_yesterday": 4,
-      "ptt_push": 0,
-      "ptt_boo": 0,
-      "keywords_hit": [
-        {
-          "tag": "CoWoS",
-          "weight": 4
-        },
-        {
-          "tag": "AI伺服器",
-          "weight": 4
-        },
-        {
-          "tag": "先進封裝",
-          "weight": 3
-        }
-      ],
-      "alert": null,
-      "score": 70,
-      "light": "🟡 中立觀望",
-      "advice": "【表現平平】股價維持在季線之上，長線算安全。三大法人近期有明顯的大量買單。 目前沒有特別突出的表現，建議多看少做。"
     }
   ]
 }
